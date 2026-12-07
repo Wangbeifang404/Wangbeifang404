@@ -1,4 +1,4 @@
-# 王北方 · Xin Wang
+# Xin Wang
 
 > 全栈开发者，做过一套 K12 英语学习平台（学员端 + 教师端 + 机构后台 + 内容工具链），从需求到上线一个人交付。
 
@@ -18,9 +18,9 @@
 
 ## 技术栈
 
-- 前端：React 18 / Vite / TypeScript / Vue
-- 后端：Spring Boot / Node.js / Python（FastAPI、脚本与数据处理）
-- 数据：PostgreSQL / SQLite / Redis
+- 前端：React 18 / Vite / TypeScript
+- 后端：Spring Boot / Python（脚本与数据处理）
+- 数据：PostgreSQL
 - 部署：Docker Compose / Nginx / HTTPS / 备份与上线清单
 - AI：LLM API 集成、Agent 工作流、内容批量生产
 
@@ -33,8 +33,7 @@
 
 ## 联系
 
-- GitHub Issue / 私信即可
-- 邮件：peachlandai@gmail.com
+- GitHub Issue 或私信即可
 
 ---
 
